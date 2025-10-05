@@ -18,4 +18,18 @@ buildscript {
     }
 }
 
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+//tasks.withType(Exec) {
+//    environment "PATH", "/opt/homebrew/bin:" + System.getenv("PATH")
+//}
+//// Global React Native configuration - this applies to all modules
+//project.ext.react = [
+//        nodeExecutableAndArgs: ["/opt/homebrew/bin/node"]
+//]
+
 apply plugin: "com.facebook.react.rootproject"
